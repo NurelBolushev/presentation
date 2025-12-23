@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: #333;
+}
+
+/* Header */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+                url("https://irecommend.ru/sites/default/files/product-images/2419911/nfKpdMk4MCvmK6ederP9JA.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 64px;
+    color: #fff;
+}
+
+.hero-content p {
+    color: #ddd;
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #1e90ff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1565c0;
+}
+
+/* Sections */
+.section {
+    padding: 70px 15%;
+}
+
+.section.light {
+    background: #f1f6fb;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+    color: #1e4e8c;
+}
+
+.center {
+    text-align: center;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.info-btn {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 20px;
+    background: #1e4e8c;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.info-btn:hover {
+    transform: scale(1.1);
+    background: #163a63;
+}
+
+/* Footer */
+footer {
+    background: #1e4e8c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    animation: fade 1.5s forwards;
+}
+
+.delay {
+    animation-delay: 0.5s;
+}
+
+.slide {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: slideUp 1s forwards;
+}
+
+/* Image + Text blocks */
+.image-text {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 12%;
+    animation: fade 1.5s forwards;
+}
+
+.image-text.reverse {
+    flex-direction: row-reverse;
+}
+
+.img-box img {
+    width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,.25);
+    transition: transform 0.4s;
+}
+
+.img-box img:hover {
+    transform: scale(1.05);
+}
+
+.text-box h2 {
+    color: #1e4e8c;
+    margin-bottom: 15px;
+}
+
+.text-box p {
+    font-size: 18px;
+}
+
+/* Facts */
+.facts {
+    background: linear-gradient(135deg, #1e4e8c, #0d2c52);
+    color: white;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+.facts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.fact-card {
+    background: rgba(255,255,255,.15);
+    padding: 25px;
+    border-radius: 20px;
+    font-size: 18px;
+    transition: transform 0.3s;
+}
+
+.fact-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Gallery */
+.gallery {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+samp {
+    color: limegreen;
+    font-family:cursive;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 15px;
+    transition: transform 0.4s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.08);
+}
+
+/* Final block */
+.final {
+    background: #f1f6fb;
+    padding: 80px 15%;
+    text-align: center;
+}
+
+.final p {
+    font-size: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Adaptive */
+@media (max-width: 900px) {
+    .image-text {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .img-box img {
+        width: 100%;
+    }
+}
+
+
+@keyframes fade {
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Adaptive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .section {
+        padding: 50px 8%;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+}
